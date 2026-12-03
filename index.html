@@ -1,108 +1,387 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-        <meta name="keywords" content="Akira Kashihara">
-        <meta name="author" content="Akira Kashihara">
-    </head>
-    <body>
-        <section class="header">
-            <h1>Akira Kashihara</h1>
-            <div class="position">
-                A Researcher
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>樫原 輝 | Akira Kashihara — 研究者・経営者</title>
+  <meta name="description"
+    content="樫原 輝（かしはら あきら）のポートフォリオ。筑波大学 研究員、一般社団法人Successability 理事。メンタルヘルス・神経多様性に向けた対人支援チャットボットの研究と社会実装。">
+  <meta name="author" content="Akira Kashihara">
+  <meta name="theme-color" content="#15171c">
+  <link rel="alternate" hreflang="ja" href="./">
+  <link rel="alternate" hreflang="en" href="./en/">
+  <meta property="og:title" content="樫原 輝 | Akira Kashihara">
+  <meta property="og:description" content="筑波大学 研究員 / 一般社団法人Successability 理事">
+  <meta property="og:type" content="profile">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ===== Sidebar ===== -->
+  <aside class="side" aria-label="プロフィール概要">
+    <div class="top">
+      <!-- 画像は images/profile.jpg に置いて差し替えることを推奨 -->
+      <img class="photo"
+        src="https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe0MqHDmNgIkrxAPwtPkX9enTiqm90X9lLZ6H0tZW29992wwFrsR3Lyi_w_5Pw5DqAViAsDQIHNYwqdncxLIYwalj33AT0zGlEOFOoXYOAMLXeJ8-YzSxd8qIfvbZCy2QNVR_3osWduZ8Q5b9NhsDeCoGTvFRpt2jR6lRt8wFi3Tp-K6jGfYWRkIStl=w1280"
+        alt="樫原 輝の写真" width="120" height="120">
+      <div>
+        <p class="name">樫原 輝</p>
+        <p class="name-alt">KASHIHARA Akira</p>
+      </div>
+      <ul class="roles">
+        <li>研究員<small>筑波大学 人間系</small></li>
+        <li class="biz">理事<small>一般社団法人Successability</small></li>
+      </ul>
+    </div>
+
+    <nav class="side-nav" aria-label="ページ内ナビゲーション">
+      <a href="#about">プロフィール</a>
+      <a href="#research">研究テーマ</a>
+      <a href="#career">経歴</a>
+      <a href="#publications">研究業績</a>
+      <a href="#grants">研究費・助成</a>
+      <a href="#activities">教育・社会貢献</a>
+      <a href="#contact">連絡先</a>
+    </nav>
+
+    <div class="foot">
+      <div class="lang" aria-label="言語切替">
+        <span aria-current="page">日本語</span>
+        <a href="en/" lang="en" hreflang="en">English</a>
+      </div>
+      <div class="ids">
+        <a href="https://orcid.org/0009-0008-0232-7396" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://researchmap.jp/akira-kashihara" target="_blank" rel="noopener">researchmap</a>
+        <a href="https://nrid.nii.ac.jp/ja/nrid/1000071000460" target="_blank" rel="noopener">KAKEN</a>
+      </div>
+    </div>
+  </aside>
+
+  <nav class="mnav" aria-label="ページ内ナビゲーション（モバイル）">
+    <a href="#about">プロフィール</a>
+    <a href="#research">研究</a>
+    <a href="#career">経歴</a>
+    <a href="#publications">業績</a>
+    <a href="#grants">研究費</a>
+    <a href="#activities">教育・社会貢献</a>
+    <a href="#contact">連絡先</a>
+  </nav>
+
+  <main id="main">
+    <!-- ===== Intro ===== -->
+    <header class="intro">
+      <div class="wrap">
+        <p class="kicker">研究者 / エンジニア / 社団法人 経営者</p>
+        <h1>少数派の人にも使いやすい、情報技術・工学技術を研究開発と活用</h1>
+        <p>
+          「多くの人が使いやすい」ではなく、「少数派の人にも使いやすい」情報技術・工学技術の研究開発と社会実装を行っています。
+          現在は、発達障害特性に関わる日常の「困りごと」の対処法提案チャットボット「ダボット」の研究開発に携わり、大学での研究員と社団法人の理事の両方の立場から社会実装を進めています。
+        </p>
+        <div class="actions">
+          <a class="btn solid" href="#publications">研究業績を見る</a>
+          <a class="btn" href="#contact">お問い合わせ</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== About ===== -->
+    <section class="sec" id="about">
+      <div class="wrap about">
+        <h2>プロフィール</h2>
+        <p>
+          筑波大学 人間系 研究員。筑波大学 理工学群 工学システム学類を卒業後、同大学大学院 エンパワーメント情報学プログラムで修士（人間情報学）を取得しました。
+        </p>
+        <p>
+          学生時代に株式会社Seginusを創業（CEO）、Forethumb合同会社を共同創業（COO）し、2023年からは一般社団法人サクセサビリティの理事として、困りごと支援チャットボット「ダボット」の研究成果を社会に届ける活動を行っています。
+        </p>
+        <ul class="kw" aria-label="研究キーワード">
+          <li>チャットボット</li>
+          <li>対人支援</li>
+          <li>メンタルヘルス</li>
+          <li>神経多様性</li>
+          <li>対話シナリオ</li>
+          <li>知識表現</li>
+          <li>ヒューマンエージェントインタラクション</li>
+          <li>ウェアラブルセンシング</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Research ===== -->
+    <section class="sec" id="research">
+      <div class="wrap">
+        <h2>研究テーマ</h2>
+        <div class="themes">
+          <div class="theme">
+            <h3>対人支援チャットボットの実用化</h3>
+            <p>
+              発達障害の特性に関わる困りごとを持つ方に、対処法を提案するチャットボットの研究開発に携わり、地域や大学での社会実装を進めています。
+              <span class="pubref">関連：JST RISTEX（代表：筑波大学人間系准教授　佐々木銀河, JPMJRS22I6）; 基盤研究(A)（代表：筑波大学人間系准教授　佐々木銀河,
+                25H00552）</span>
+            </p>
+          </div>
+          <div class="theme">
+            <h3>対話シナリオ生成と知識表現</h3>
+            <p>
+              支援の知識をチャットボットの対話に落とし込む手法を研究しています。たとえば、階層的クラスタリングを用いてメニュー型チャットボットの対話シナリオを自動生成するアルゴリズムを提案しています。
+              <span class="pubref">関連：科研費 研究活動スタート支援（研究代表者, 24K22794）; HAI 2025（13th International Conference on
+                Human-Agent
+                Interaction）</span>
+            </p>
+          </div>
+          <div class="theme">
+            <h3>食とセンシング・インタフェース</h3>
+            <p>
+              圧力センサアレイを用いた眼鏡型の咀嚼検出デバイスや、主観的なおいしさを色の光で示す照明デバイスなど、食に関わるセンシングとインタフェースを開発してきました。
+              <span class="pubref">関連：Sensors and Materials（2025）;IEEE/SICE SII 2020</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Career ===== -->
+    <section class="sec" id="career">
+      <div class="wrap">
+        <h2>経歴</h2>
+
+        <figure style="margin:0">
+          <div class="chart-wrap">
+            <div class="chart" role="img" aria-label="2014年から現在までの経歴チャート。詳細は下の一覧を参照。">
+              <span class="corner"></span>
+              <span class="yr" style="grid-column:2">2014</span><span class="yr" style="grid-column:3">2015</span><span
+                class="yr" style="grid-column:4">2016</span><span class="yr" style="grid-column:5">2017</span><span
+                class="yr" style="grid-column:6">2018</span><span class="yr" style="grid-column:7">2019</span><span
+                class="yr" style="grid-column:8">2020</span><span class="yr" style="grid-column:9">2021</span><span
+                class="yr" style="grid-column:10">2022</span><span class="yr" style="grid-column:11">2023</span><span
+                class="yr" style="grid-column:12">2024</span><span class="yr" style="grid-column:13">2025</span><span
+                class="yr" style="grid-column:14">2026</span>
+
+              <span class="lane r" style="grid-row:2">学歴</span>
+              <span class="bar r edu" style="grid-row:2;grid-column:2/7">筑波大学 工学システム学類</span>
+              <span class="bar r edu" style="grid-row:2;grid-column:7/11">筑波大学大学院 エンパワーメント情報学プログラム</span>
+
+              <span class="lane r sep" style="grid-row:3">研究職</span>
+              <span class="bar r" style="grid-row:3;grid-column:4/7">産総研（AIST）</span>
+              <span class="bar r" style="grid-row:3;grid-column:9/10">DC1</span>
+              <span class="bar r now" style="grid-row:3;grid-column:10/15">筑波大学 研究員</span>
+
+              <span class="lane b sep" style="grid-row:4">経営</span>
+              <span class="bar b short" style="grid-row:4;grid-column:3/4">株式会社Seginus</span>
+              <span class="bar b" style="grid-row:4;grid-column:4/6">合同会社Forethumb</span>
+              <span class="bar b now" style="grid-row:4;grid-column:11/15">一般社団法人サクセサビリティ 理事</span>
             </div>
-        </section>
-        <section class="links">
-        </section>
-        <section class="projects">
-            <h2>Projects</h2>
-            <h3>LEADYOU (2019-)</h3>
-            <p>LEADYOU helps you make README.md on your GitHub repository. 
-                It fills out several items of it automatically.</p>
-        </section>
-        <section class="job-history">
-            <h2>Work Experience</h2>
-            <h3>A Researcher </h3>
-            <span>University of Tsukuba (2022-)</span>
-            <h3>COO / Executive Member / Co-founder</h3>
-            <span>Forethumb LLC (2016-2018)</span>
-            <h3>Technical Staff</h3>
-            <span>AIST: National Institute of Advanced Industrial Science and Technology (2016-2019)</span>
-            <h3>CEO / Founder</h3>
-            <span>Seginus Co.Ltd. (2015-2016)</span>
-        </section>
-        <section class="education">
-            <h2>Education</h2>
-            <ul>
-                <li>Ph.D. Program in Empowerment  Informatics, University of Tsukuba, JAPAN (2019 - Present)</li>
-                <li>College of Engineering Systems, University of Tsukuba, JAPAN (2014-2019)</li>
+          </div>
+          <figcaption class="chart-note legend">
+            <span class="r">研究職</span><span class="e">学歴</span><span class="b">経営・事業</span>
+          </figcaption>
+        </figure>
+
+        <div class="two">
+          <div>
+            <h3>職歴</h3>
+            <ul class="dl">
+              <li class="b"><span class="t">2023 – 現在</span><span><b>理事</b><span
+                    class="s">一般社団法人Successability</span></span></li>
+              <li class="r"><span class="t">2022 – 現在</span><span><b>研究員</b><span class="s">筑波大学</span></span></li>
+              <li class="r"><span class="t">2021 – 2022</span><span><b>特別研究員（DC1）</b><span
+                    class="s">日本学術振興会</span></span></li>
+              <li class="r"><span class="t">2016 – 2019</span><span><b>テクニカルスタッフ</b><span class="s">国立研究開発法人
+                    産業技術総合研究所</span></span></li>
+              <li class="b"><span class="t">2016 – 2018</span><span><b>COO・共同創業者</b><span
+                    class="s">合同会社Forethumb</span></span></li>
+              <li class="b"><span class="t">2015 – 2016</span><span><b>代表取締役CEO・創業者</b><span
+                    class="s">株式会社Seginus</span></span></li>
             </ul>
-        </section>
-        <section class="degrees">
-            <h2>Degree</h2>
-            <h3>Master of Human Informatics</h3>
-            <span>University of Tsukuba, 2021</span>
-            <h3>Bachelor of Engineering</h3>
-            <span>University of Tsukuba, 2019</span>
-        </section>
-        <section class="publications">
-            <h2>Publications</h2>
-            <h3>Peer-reviewed International Conference Paper</h3>
-            <ol>
-                <li>Akira Kashihara, Tomoyuki Yamaguchi, "A Development of Color Lighting Device to Indicate Subjective Palatability",
-                     2020 IEEE/SICE International Symposium on System Integration, Hawaii, USA, Jan. 2020.<br>
-                    doi: <a href="https://doi.org/10.1109/SII46433.2020.9025936">https://doi.org/10.1109/SII46433.2020.9025936</a>
-                </li>
-            </ol>
-        </section>
-        <section class="grant">
-            <h2>Grant & Adoption</h2>
-            <h3>The Japan Society for the Promotion of Science (JSPS), DC1 (2021-2022)</h3>
-            <span>Ref. URL) <a href="https://www.jsps.go.jp/j-pd/data/saiyo_ichiran/r03/dc1/r3_dc1.pdf">https://www.jsps.go.jp/j-pd/data/saiyo_ichiran/r03/dc1/r3_dc1.pdf</a> 
-                (written in Japanese)
-            </span>
-            <h3>The Japan Society for the Promotion of Science (JSPS), Grant-in-Aid for JSPS Fellows (2021-2022)</h3>
-            <span>
-                Ref. URL) <a href="https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-21J20373/">https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-21J20373/</a> 
-            </span>
-            <h3>Challenge Grant (Grant from my graduate course, 2020-2021)</h3>
-            <h3>Unicorn Company Development Program (2019-2020)</h3>
-            <span>Ref. URL) <a href="https://www.sanrenhonbu.tsukuba.ac.jp/%e4%bb%a4%e5%92%8c%e5%85%83%e5%b9%b4%e5%ba%a6%e3%83%9c%e3%82%b9%e3%83%88%e3%83%b3cic%e3%82%92%e6%8b%a0%e7%82%b9%e3%81%a8%e3%81%99%e3%82%8b%e3%80%8c%e5%9b%bd%e9%9a%9b%e3%83%a6%e3%83%8b%e3%82%b3/">Reference</a>  
-                (written in Japanese)
-            </span>
-            <h3>Edge Next Advanced (2017-2018)</h3>
-            <span>Ref. URL) <a href="https://www.sanrenhonbu.tsukuba.ac.jp/2017gtentaiwan/">https://www.sanrenhonbu.tsukuba.ac.jp/2017gtentaiwan/</a> (written in Japanese)</span>
-            <h3>Talent Connect (2016)</h3>
-            <span>Ref. URL) <a href="https://www.sanrenhonbu.tsukuba.ac.jp/talent-connect_seedzjinzai_koyama/">https://www.sanrenhonbu.tsukuba.ac.jp/talent-connect_seedzjinzai_koyama/</a> (written in Japanese)</span>
-        </section>
-        <section class="licence">
-            <h2>Licence</h2>
-            <ol>
-                <li>Amateur Third-Class Radio Operator</li>
-                <li>Driver Licence (Semimedium-sized motor vehicle)</li>
-            </ol>
-        </section>
-        <section class="lecture">
-            <h2>Teaching Assistant & Lecture</h2>
-            <h3>Teaching Assistant</h3>
-            <ol>
-                <li>Research Proposal Writing Workshop in Intelligent and Mechanical Interaction Systems II (2021)</li>
-                <li>Tsukuba Creative Camp Advanced (2020)</li>
-                <li>Technical English Exercise (2020)</li>
-                <li>Tsukuba Creative Camp Advanced (2019)</li>
-            </ol>
-            <h3>Adviser</h3>
-            <ol>
-                <li>Tsukuba Creative Camp Advanced (2018)</li>
-            </ol>
-            <h3>Lecture</h3>
-            <ol>
-                <li>The Program for the Development of Next-Generation Leaders (2017)</li>
-                <li><a href="https://ssp.jst.go.jp/report2017/k_vol144.html ">Sakura Science Plan, JST Program (2017)</a></li>
-            </ol>
-        </section>
-        <footer>
-            &copy; Akira Kashihara &lt;akira.kashihara[at]hotmail.com&gt;
-        </footer>
-    </body>
+          </div>
+          <div>
+            <h3>学歴</h3>
+            <ul class="dl">
+              <li><span class="t">2019 – 2023</span><span>筑波大学大学院 エンパワーメント情報学プログラム 博士課程（中途退学）</span></li>
+              <li><span class="t">2014 – 2019</span><span>筑波大学 理工学群 工学システム学類</span></li>
+            </ul>
+            <h3 style="margin-top:32px">学位</h3>
+            <ul class="dl">
+              <li><span class="t">2021</span><span>修士（人間情報学）筑波大学</span></li>
+              <li><span class="t">2019</span><span>学士（工学）筑波大学</span></li>
+            </ul>
+            <h3 style="margin-top:32px">資格</h3>
+            <ul class="dl">
+              <li><span class="t">—</span><span>第三級アマチュア無線技士</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Publications ===== -->
+    <section class="sec" id="publications">
+      <div class="wrap">
+        <h2>研究業績</h2>
+        <ol class="pubs" reversed>
+          <li>
+            <div class="meta"><span class="type conf">国際会議</span><span class="y">2026</span></div>
+            <span class="title">An Algorithm to Generate Menu-Based Chatbot Dialogue Scenarios Based On Hierarchical
+              Clustering</span>
+            <span class="au"><b>Akira Kashihara</b>, Fukuko Hasegawa, Maki Miyanishi, Rina Horiguchi, Minami Watanabe,
+              Ginga Sasaki</span>
+            <span class="venue">Proceedings of the 13th International Conference on Human-Agent Interaction, pp.
+              350–352</span>
+            <a class="link" href="https://doi.org/10.1145/3765766.3765805" target="_blank" rel="noopener">DOI:
+              10.1145/3765766.3765805</a>
+          </li>
+          <li>
+            <div class="meta"><span class="type">論文誌</span><span class="y">2025</span></div>
+            <span class="title">Development of an Eyeglass-type Chewing Detection Device with a Pressure Sensor
+              Array</span>
+            <span class="au">Yuki Nishimura, <b>Akira Kashihara</b>, Tomoyuki Yamaguchi</span>
+            <span class="venue">Sensors and Materials, vol. 37, no. 8, pp. 3389–3398</span>
+            <a class="link" href="https://doi.org/10.18494/SAM5624" target="_blank" rel="noopener">DOI:
+              10.18494/SAM5624</a>
+          </li>
+          <li>
+            <div class="meta"><span class="type ip">特許出願</span><span class="y">2025</span></div>
+            <span class="title">情報処理装置、情報処理方法、プログラム、及び記録媒体</span>
+            <span class="venue">特願2025-78962</span>
+          </li>
+          <li>
+            <div class="meta"><span class="type conf">国際会議</span><span class="y">2024</span></div>
+            <span class="title">The Exploratory Survey of Usage Data with Chatbot for Neurodiverse Individuals</span>
+            <span class="au"><b>Akira Kashihara</b>, Fukuko Hasegawa, Tomone Takahashi, Masayoshi Ogura, Hideyuki
+              Haraguchi, Ginga Sasaki</span>
+            <span class="venue">39th Pacific Rim International Conference on Disability and Diversity, Honolulu, HI,
+              USA, pp. 230–249</span>
+            <a class="link" href="https://rdsjournal.org/index.php/journal/issue/view/81" target="_blank"
+              rel="noopener">掲載号を見る（rdsjournal.org）</a>
+          </li>
+          <li>
+            <div class="meta"><span class="type conf">国際会議</span><span class="y">2020</span></div>
+            <span class="title">A Development of Color Lighting Device to Indicate Subjective Palatability</span>
+            <span class="au"><b>Akira Kashihara</b>, Tomoyuki Yamaguchi</span>
+            <span class="venue">2020 IEEE/SICE International Symposium on System Integration (SII), Honolulu, HI, USA,
+              pp. 675–680</span>
+            <a class="link" href="https://doi.org/10.1109/SII46433.2020.9025936" target="_blank" rel="noopener">DOI:
+              10.1109/SII46433.2020.9025936</a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Grants ===== -->
+    <section class="sec" id="grants">
+      <div class="wrap">
+        <h2>研究費・助成</h2>
+        <table class="grants">
+          <thead>
+            <tr>
+              <th scope="col">期間</th>
+              <th scope="col">名称</th>
+              <th scope="col">役割</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="t">2025 – 2028</td>
+              <td class="n">人と機械が調和した発達障害未診断者の相談対応モデルの創出と社会実装<span class="s">科研費 基盤研究(A) 25H00552（研究代表者：佐々木 銀河）</span>
+              </td>
+              <td class="rl"><span class="role co">研究分担者</span></td>
+            </tr>
+            <tr>
+              <td class="t">2024 – 2026</td>
+              <td class="n">メンタルヘルスなどの分野で対人支援を行うチャットボットの実用化に向けた研究<span class="s">科研費 研究活動スタート支援 24K22794</span></td>
+              <td class="rl"><span class="role pi">研究代表者</span></td>
+            </tr>
+            <tr>
+              <td class="t">2021 – 2022</td>
+              <td class="n">日本学術振興会 特別研究員奨励費<span class="s">課題番号 21J20373（特別研究員 DC1）</span></td>
+              <td class="rl"><span class="role pi">研究代表者</span></td>
+            </tr>
+            <tr>
+              <td class="t">2020 – 2021</td>
+              <td class="n">大学院プログラム チャレンジグラント</td>
+              <td class="rl"><span class="role sel">採択</span></td>
+            </tr>
+            <tr>
+              <td class="t">2019 – 2020</td>
+              <td class="n">ユニコーン企業育成プログラム MOMO</td>
+              <td class="rl"><span class="role sel">採択</span></td>
+            </tr>
+            <tr>
+              <td class="t">2017 – 2018</td>
+              <td class="n">EDGE-NEXT Advanced</td>
+              <td class="rl"><span class="role sel">採択</span></td>
+            </tr>
+            <tr>
+              <td class="t">2016</td>
+              <td class="n">Talent Connect</td>
+              <td class="rl"><span class="role sel">採択</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Teaching & Outreach ===== -->
+    <section class="sec" id="activities">
+      <div class="wrap">
+        <h2>教育・社会貢献</h2>
+        <h3>教育・講義</h3>
+        <ul class="dl">
+          <li><span class="t">2021</span><span>TA：知能機能システム研究提案書作成演習 II</span></li>
+          <li><span class="t">2020</span><span>TA：技術英語演習</span></li>
+          <li><span class="t">2019 – 2020</span><span>TA：Tsukuba Creative Camp Advanced</span></li>
+          <li><span class="t">2018</span><span>アドバイザー：Tsukuba Creative Camp Advanced</span></li>
+          <li><span class="t">2017</span><span>講師：次世代リーダー育成プログラム</span></li>
+          <li><span class="t">2017</span><span>講師：さくらサイエンスプラン（JST）</span></li>
+          <li><span class="t">2015 – 2016</span><span>講師：ベンチャービジネス</span></li>
+        </ul>
+
+        <h3 style="margin-top:40px">社会貢献活動</h3>
+        <!--
+          社会貢献活動を追加する場合は、下の .note を削除し、次の形式で追記してください。
+          <ul class="dl">
+            <li><span class="t">2025.10</span><span>講師：〇〇セミナー「タイトル」（主催：〇〇）</span></li>
+          </ul>
+        -->
+        <p class="note">
+          社会貢献活動の詳細は
+          <a href="https://researchmap.jp/akira-kashihara/social_contribution" target="_blank"
+            rel="noopener">researchmap</a>
+          をご覧ください。
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="sec" id="contact">
+      <div class="wrap">
+        <h2>連絡先</h2>
+        <div class="contact">
+          <div><span class="k">メール</span><span class="v">kashihara.akira.sp[at]alumni.tsukuba.ac.jp<br><small
+                style="color:var(--muted)">[at] を @ に置き換えてください</small></span></div>
+          <a href="https://orcid.org/0009-0008-0232-7396" target="_blank" rel="noopener"><span
+              class="k">ORCID</span><span class="v">0009-0008-0232-7396</span></a>
+          <a href="https://researchmap.jp/akira-kashihara" target="_blank" rel="noopener"><span
+              class="k">researchmap</span><span class="v">researchmap.jp/akira-kashihara</span></a>
+          <a href="https://nrid.nii.ac.jp/ja/nrid/1000071000460" target="_blank" rel="noopener"><span
+              class="k">KAKEN</span><span class="v">研究者番号 71000460</span></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot-main">
+      <div class="wrap">
+        <span>&copy; 2026 樫原 輝 / Akira Kashihara</span>
+        <a href="#main">ページの先頭へ</a>
+      </div>
+    </footer>
+  </main>
+</body>
+
 </html>
